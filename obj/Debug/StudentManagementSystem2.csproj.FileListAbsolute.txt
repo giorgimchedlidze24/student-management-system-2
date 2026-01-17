@@ -1,0 +1,10 @@
+C:\Users\Admin\source\repos\StudentManagementSystem2\StudentManagementSystem2\bin\Debug\StudentManagementSystem2.exe.config
+C:\Users\Admin\source\repos\StudentManagementSystem2\StudentManagementSystem2\bin\Debug\StudentManagementSystem2.exe
+C:\Users\Admin\source\repos\StudentManagementSystem2\StudentManagementSystem2\bin\Debug\StudentManagementSystem2.pdb
+C:\Users\Admin\source\repos\StudentManagementSystem2\StudentManagementSystem2\obj\Debug\StudentManagementSystem2.csproj.AssemblyReference.cache
+C:\Users\Admin\source\repos\StudentManagementSystem2\StudentManagementSystem2\obj\Debug\StudentManagementSystem2.Form1.resources
+C:\Users\Admin\source\repos\StudentManagementSystem2\StudentManagementSystem2\obj\Debug\StudentManagementSystem2.Properties.Resources.resources
+C:\Users\Admin\source\repos\StudentManagementSystem2\StudentManagementSystem2\obj\Debug\StudentManagementSystem2.csproj.GenerateResource.cache
+C:\Users\Admin\source\repos\StudentManagementSystem2\StudentManagementSystem2\obj\Debug\StudentManagementSystem2.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\StudentManagementSystem2\StudentManagementSystem2\obj\Debug\StudentManagementSystem2.exe
+C:\Users\Admin\source\repos\StudentManagementSystem2\StudentManagementSystem2\obj\Debug\StudentManagementSystem2.pdb
